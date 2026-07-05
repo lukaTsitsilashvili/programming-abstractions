@@ -1,0 +1,19 @@
+# Prebuilt binaries 
+*.lib
+*.exe
+*.jar
+
+# Visual Studio
+.vs/
+*.vcxproj.user
+x64/
+x86/
+Debug/
+Release/
+
+# Common build output
+*.o
+*.obj
+*.out
+*.exe
+build/
